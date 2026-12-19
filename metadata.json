@@ -1,0 +1,6 @@
+{
+  "name": "Karina Comercial",
+  "description": "Site institucional e catálogo de produtos da Karina Comercial em Chimoio, Moçambique — importação e exportação de pneus e motorizadas de qualidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
